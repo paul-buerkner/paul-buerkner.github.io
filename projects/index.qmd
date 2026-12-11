@@ -16,7 +16,37 @@ source("../publications/publications.R")
 Here you can find an overview of my current research projects. A list
 of past research projects can be found at the [bottom of this page](#past-projects). 
 
-## grammo: A grammar of probabilistic models {#grammo}
+## TRIBE: Everybody's Bayesian Inference in Real Time {#tribe}
+
+Uncertainty is woven into the fabric of data analysis, and quantifying it appropriately is essential for trustworthy results and well-informed decisions. Bayesian inference provides a consistent, probabilistic framework for this task and is widely used in academia, industry, and the public sector. Yet its computational cost often renders it infeasible in practice: for many models of real interest, it is orders of magnitude too slow.
+Amortized Bayesian inference (ABI) offers a path towards real-time solutions. In a training phase, neural networks learn to distill the relevant information from a probabilistic model; in the subsequent inference phase, they infer the model's hidden parameters for any new data set in real time. However, current ABI methods work reliably only for relatively simple models and do not yet scale to the complexity of many real-world applications.
+The goal of the ERC Consolidator Grant project TRIBE is to develop a new generation of neural ABI methods that enable trustworthy real-time Bayesian inference for everyone working with data, pushing the boundaries of amortization while staying within realistic resource and time constraints. Achieving this requires new research at the intersection of statistics and deep learning. 
+
+Overarching Topics: 
+[Amortized Inference](../research#abi){.btn .btn-outline-primary .btn role="button" .btn-page-header .btn-xs}
+[Machine-Assisted Workflows](../research#machine-workflow){.btn .btn-outline-primary .btn role="button" .btn-page-header .btn-xs}
+[Uncertainty Quantification](../research#uncertainty-quantification){.btn .btn-outline-primary .btn role="button" .btn-page-header .btn-xs}
+
+<!--
+Project Members: 
+-->
+
+Funders: 
+[European Research Council (ERC)](https://erc.europa.eu/){.btn .btn-outline-primary .btn role="button" .btn-page-header .btn-xs}
+
+Funding Period: 2027 -- 2032
+
+<!-- Publications: -->
+
+```{r}
+#| echo: false
+#| output: asis
+# render_publications(project = "tribe", author = "TODO")
+```
+
+<!-- -->
+
+## grammo: A Grammar of Probabilistic Models {#grammo}
 
 This project aims to design and implement grammo: a novel mid-level grammar 
 for expressing Bayesian statistical models. Grammo will provide substantially more flexibility, 
