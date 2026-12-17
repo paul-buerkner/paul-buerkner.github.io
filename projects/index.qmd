@@ -41,7 +41,8 @@ Publications:
 ```{r}
 #| echo: false
 #| output: asis
-render_publications(project = "tribe")
+tribe_authors <- c("Bürkner, P. C.", "Kucharský, Š.")
+render_publications(project = "tribe", author = tribe_authors)
 ```
 
 <!-- -->
