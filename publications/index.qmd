@@ -21,7 +21,6 @@ source("publications.R")
 render_publications(status = "in review")
 ```
 
-<!--
 ## Accepted
 
 ```{r}
@@ -29,7 +28,6 @@ render_publications(status = "in review")
 #| output: asis
 # render_publications(status = "accepted")
 ```
--->
 
 ## 2026
 

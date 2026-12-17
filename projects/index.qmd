@@ -36,12 +36,12 @@ Funders:
 
 Funding Period: 2027 -- 2032
 
-<!-- Publications: -->
+Publications:
 
 ```{r}
 #| echo: false
 #| output: asis
-# render_publications(project = "tribe", author = "TODO")
+render_publications(project = "tribe")
 ```
 
 <!-- -->
